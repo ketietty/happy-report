@@ -6,21 +6,32 @@
   <title>快樂行不行期末報告</title>
   <style>
     :root {
-      color-scheme: dark;
-      --bg: #101010;
-      --panel: #181818;
-      --red: #c82222;
-      --text: #f5f5f5;
-      --muted: #c9c9c9;
+      color-scheme: light;
+      --bg: #f7f1df;
+      --panel: #fffdf5;
+      --red: #c62828;
+      --text: #202020;
+      --muted: #5f5a4c;
+      --line: #202020;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
       min-height: 100vh;
-      font-family: "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+      font-family: "Comic Sans MS", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
       background: var(--bg);
       color: var(--text);
       overflow: hidden;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(32,32,32,.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(32,32,32,.04) 1px, transparent 1px);
+      background-size: 34px 34px;
     }
     main {
       height: 100vh;
@@ -34,9 +45,9 @@
       min-height: min(680px, calc(100vh - 120px));
       padding: 54px 64px;
       background: var(--panel);
-      border: 1px solid #303030;
+      border: 3px solid var(--line);
       border-radius: 8px;
-      box-shadow: 0 24px 80px rgba(0,0,0,.35);
+      box-shadow: 10px 10px 0 rgba(32,32,32,.18);
       position: relative;
     }
     .slide.active {
@@ -49,6 +60,9 @@
       font-size: 24px;
       font-weight: 700;
       margin-bottom: 22px;
+      text-decoration: underline;
+      text-decoration-thickness: 3px;
+      text-underline-offset: 6px;
     }
     h1 {
       margin: 0 0 22px;
@@ -81,11 +95,12 @@
       margin-top: 18px;
     }
     .box {
-      border: 1px solid #383838;
+      border: 3px solid var(--line);
       border-radius: 8px;
       padding: 22px;
-      background: #202020;
+      background: #fff8df;
       min-height: 170px;
+      box-shadow: 5px 5px 0 rgba(32,32,32,.14);
     }
     .box b {
       display: block;
@@ -101,7 +116,16 @@
       color: var(--muted);
       display: flex;
       justify-content: space-between;
+      gap: 18px;
       font-size: 18px;
+    }
+    .student-id {
+      position: absolute;
+      right: 64px;
+      bottom: 58px;
+      color: var(--text);
+      font-size: 22px;
+      font-weight: 700;
     }
     .controls {
       position: fixed;
@@ -113,12 +137,13 @@
     button {
       width: 44px;
       height: 44px;
-      border: 1px solid #444;
+      border: 3px solid var(--line);
       border-radius: 6px;
-      background: #202020;
-      color: white;
+      background: #fffdf5;
+      color: var(--text);
       font-size: 22px;
       cursor: pointer;
+      box-shadow: 3px 3px 0 rgba(32,32,32,.22);
     }
     @media (max-width: 720px) {
       main { padding: 18px; }
@@ -137,14 +162,14 @@
       <div class="label">報告主題</div>
       <h1>不是落後，<br>而是找到自己的節奏</h1>
       <p>從金錢壓力、社群比較與未來焦慮，談年輕人的快樂。</p>
-      <div class="footer"><span>快樂行不行期末報告</span><span>1 / 10</span></div>
+      <div class="student-id">10822409 陳霆軒</div>
+      <div class="footer"><span>快樂行不行期末報告</span><span>1 / 11</span></div>
     </section>
     <section class="slide">
       <div class="label">開場問題</div>
       <h2>為什麼別人花錢好像都不用想？</h2>
       <p>課金、吃飯、買東西，明明只是日常，卻可能變成年輕人的比較壓力。</p>
-      <p><strong>讓聽眾先想到自己的經驗。</strong></p>
-      <div class="footer"><span>開場問題</span><span>2 / 10</span></div>
+      <div class="footer"><span>開場問題</span><span>2 / 11</span></div>
     </section>
     <section class="slide">
       <div class="label">主題說明</div>
@@ -155,7 +180,7 @@
         <div class="box"><b>未來焦慮</b><p>讓方向變模糊。</p></div>
       </div>
       <p>快樂一定要建立在比別人更早成功、花得更多、過得更精彩上嗎？</p>
-      <div class="footer"><span>主題說明</span><span>3 / 10</span></div>
+      <div class="footer"><span>主題說明</span><span>3 / 11</span></div>
     </section>
     <section class="slide">
       <div class="label">問題分析</div>
@@ -165,28 +190,28 @@
         <li><strong>社群比較：</strong>只看見別人的成果。</li>
         <li><strong>未來焦慮：</strong>別人有方向，自己還在探索。</li>
       </ul>
-      <div class="footer"><span>問題分析</span><span>4 / 10</span></div>
+      <div class="footer"><span>問題分析</span><span>4 / 11</span></div>
     </section>
     <section class="slide">
       <div class="label">個人經驗案例</div>
       <h2>我的觀察：他們的錢哪來的？</h2>
       <p>同年齡的人開始討論股票賺了多少、存了多少錢，甚至買車、買房、結婚。</p>
       <p><strong>不是只有羨慕，也會開始懷疑自己的生活節奏。</strong></p>
-      <div class="footer"><span>個人經驗案例</span><span>5 / 10</span></div>
+      <div class="footer"><span>個人經驗案例</span><span>5 / 11</span></div>
     </section>
     <section class="slide">
       <div class="label">案例延伸</div>
       <h2>日常消費也是縮影</h2>
       <p>有些人可以自然地買衣服、包包、鞋子，或常常聚餐、喝咖啡、看演唱會。</p>
       <p>真正比較的，可能是背後的<strong>金錢自由感</strong>。</p>
-      <div class="footer"><span>案例延伸</span><span>6 / 10</span></div>
+      <div class="footer"><span>案例延伸</span><span>6 / 11</span></div>
     </section>
     <section class="slide">
       <div class="label">理論連結</div>
       <h2>社會比較理論</h2>
       <p>當我們不確定自己過得好不好，就容易用別人的生活，當成判斷自己的標準。</p>
       <p>但我們看到的常常只是結果、成果、消費能力與生活品質。</p>
-      <div class="footer"><span>理論連結</span><span>7 / 10</span></div>
+      <div class="footer"><span>理論連結</span><span>7 / 11</span></div>
     </section>
     <section class="slide">
       <div class="label">案例分析重點</div>
@@ -198,7 +223,7 @@
         <li>節奏被打亂。</li>
       </ul>
       <p>落後感不一定來自失敗，而是來自用他人的速度衡量自己。</p>
-      <div class="footer"><span>案例分析重點</span><span>8 / 10</span></div>
+      <div class="footer"><span>案例分析重點</span><span>8 / 11</span></div>
     </section>
     <section class="slide">
       <div class="label">解決策略</div>
@@ -209,14 +234,21 @@
         <li><strong>小步前進：</strong>設定能承受的目標。</li>
       </ul>
       <p>目標不一定要很大，但要能持續。</p>
-      <div class="footer"><span>解決策略</span><span>9 / 10</span></div>
+      <div class="footer"><span>解決策略</span><span>9 / 11</span></div>
     </section>
     <section class="slide">
       <div class="label">結論</div>
       <h2>快樂要怎樣才會行？</h2>
       <p>知道自己在哪裡，要往哪裡走，並用適合自己的速度前進。</p>
       <p><strong>不是落後，而是找到自己的節奏。</strong></p>
-      <div class="footer"><span>結論</span><span>10 / 10</span></div>
+      <div class="footer"><span>結論</span><span>10 / 11</span></div>
+    </section>
+    <section class="slide">
+      <div class="label">致謝</div>
+      <h2>謝謝大家的聆聽</h2>
+      <p>希望我們都能在比較與壓力中，慢慢找到適合自己的生活節奏。</p>
+      <p><strong>謝謝大家。</strong></p>
+      <div class="footer"><span>致謝</span><span>11 / 11</span></div>
     </section>
   </main>
   <div class="controls">
