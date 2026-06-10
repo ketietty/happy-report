@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>快樂行不行期末報告</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #101010;
+      --panel: #181818;
+      --red: #c82222;
+      --text: #f5f5f5;
+      --muted: #c9c9c9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      overflow: hidden;
+    }
+    main {
+      height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 36px;
+    }
+    .slide {
+      display: none;
+      width: min(1120px, 100%);
+      min-height: min(680px, calc(100vh - 120px));
+      padding: 54px 64px;
+      background: var(--panel);
+      border: 1px solid #303030;
+      border-radius: 8px;
+      box-shadow: 0 24px 80px rgba(0,0,0,.35);
+      position: relative;
+    }
+    .slide.active {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .label {
+      color: var(--red);
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 22px;
+    }
+    h1 {
+      margin: 0 0 22px;
+      font-size: 58px;
+      line-height: 1.22;
+      letter-spacing: 0;
+    }
+    h2 {
+      margin: 0 0 28px;
+      font-size: 48px;
+      line-height: 1.25;
+      letter-spacing: 0;
+    }
+    p, li {
+      font-size: 30px;
+      line-height: 1.65;
+      margin: 0 0 12px;
+    }
+    ul {
+      margin: 0;
+      padding-left: 1.2em;
+    }
+    strong {
+      color: var(--red);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 18px;
+    }
+    .box {
+      border: 1px solid #383838;
+      border-radius: 8px;
+      padding: 22px;
+      background: #202020;
+      min-height: 170px;
+    }
+    .box b {
+      display: block;
+      color: var(--red);
+      font-size: 28px;
+      margin-bottom: 8px;
+    }
+    .footer {
+      position: absolute;
+      left: 64px;
+      right: 64px;
+      bottom: 26px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      font-size: 18px;
+    }
+    .controls {
+      position: fixed;
+      right: 24px;
+      bottom: 20px;
+      display: flex;
+      gap: 8px;
+    }
+    button {
+      width: 44px;
+      height: 44px;
+      border: 1px solid #444;
+      border-radius: 6px;
+      background: #202020;
+      color: white;
+      font-size: 22px;
+      cursor: pointer;
+    }
+    @media (max-width: 720px) {
+      main { padding: 18px; }
+      .slide { padding: 32px 24px; min-height: calc(100vh - 80px); }
+      h1 { font-size: 36px; }
+      h2 { font-size: 32px; }
+      p, li { font-size: 22px; }
+      .grid { grid-template-columns: 1fr; }
+      .footer { left: 24px; right: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="slide active">
+      <div class="label">報告主題</div>
+      <h1>不是落後，<br>而是找到自己的節奏</h1>
+      <p>從金錢壓力、社群比較與未來焦慮，談年輕人的快樂。</p>
+      <div class="footer"><span>快樂行不行期末報告</span><span>1 / 10</span></div>
+    </section>
+    <section class="slide">
+      <div class="label">開場問題</div>
+      <h2>為什麼別人花錢好像都不用想？</h2>
+      <p>課金、吃飯、買東西，明明只是日常，卻可能變成年輕人的比較壓力。</p>
+      <p><strong>讓聽眾先想到自己的經驗。</strong></p>
+      <div class="footer"><span>開場問題</span><span>2 / 10</span></div>
+    </section>
+    <section class="slide">
+      <div class="label">主題說明</div>
+      <h2>我們真正想問的是</h2>
+      <div class="grid">
+        <div class="box"><b>金錢壓力</b><p>讓人覺得慢了。</p></div>
+        <div class="box"><b>社群比較</b><p>放大生活差距。</p></div>
+        <div class="box"><b>未來焦慮</b><p>讓方向變模糊。</p></div>
+      </div>
+      <p>快樂一定要建立在比別人更早成功、花得更多、過得更精彩上嗎？</p>
+      <div class="footer"><span>主題說明</span><span>3 / 10</span></div>
+    </section>
+    <section class="slide">
+      <div class="label">問題分析</div>
+      <h2>落後感從哪裡來？</h2>
+      <ul>
+        <li><strong>金錢壓力：</strong>收入、投資、消費能力。</li>
+        <li><strong>社群比較：</strong>只看見別人的成果。</li>
+        <li><strong>未來焦慮：</strong>別人有方向，自己還在探索。</li>
+      </ul>
+      <div class="footer"><span>問題分析</span><span>4 / 10</span></div>
+    </section>
+    <section class="slide">
+      <div class="label">個人經驗案例</div>
+      <h2>我的觀察：他們的錢哪來的？</h2>
+      <p>同年齡的人開始討論股票賺了多少、存了多少錢，甚至買車、買房、結婚。</p>
+      <p><strong>不是只有羨慕，也會開始懷疑自己的生活節奏。</strong></p>
+      <div class="footer"><span>個人經驗案例</span><span>5 / 10</span></div>
+    </section>
+    <section class="slide">
+      <div class="label">案例延伸</div>
+      <h2>日常消費也是縮影</h2>
+      <p>有些人可以自然地買衣服、包包、鞋子，或常常聚餐、喝咖啡、看演唱會。</p>
+      <p>真正比較的，可能是背後的<strong>金錢自由感</strong>。</p>
+      <div class="footer"><span>案例延伸</span><span>6 / 10</span></div>
+    </section>
+    <section class="slide">
+      <div class="label">理論連結</div>
+      <h2>社會比較理論</h2>
+      <p>當我們不確定自己過得好不好，就容易用別人的生活，當成判斷自己的標準。</p>
+      <p>但我們看到的常常只是結果、成果、消費能力與生活品質。</p>
+      <div class="footer"><span>理論連結</span><span>7 / 10</span></div>
+    </section>
+    <section class="slide">
+      <div class="label">案例分析重點</div>
+      <h2>真正的問題不是沒追上</h2>
+      <ul>
+        <li>看見成果。</li>
+        <li>開始比較。</li>
+        <li>否定自己。</li>
+        <li>節奏被打亂。</li>
+      </ul>
+      <p>落後感不一定來自失敗，而是來自用他人的速度衡量自己。</p>
+      <div class="footer"><span>案例分析重點</span><span>8 / 10</span></div>
+    </section>
+    <section class="slide">
+      <div class="label">解決策略</div>
+      <h2>幸福行動方案</h2>
+      <ul>
+        <li><strong>定位自己：</strong>我現在在哪個階段？</li>
+        <li><strong>調整比較：</strong>不要只看別人的成果。</li>
+        <li><strong>小步前進：</strong>設定能承受的目標。</li>
+      </ul>
+      <p>目標不一定要很大，但要能持續。</p>
+      <div class="footer"><span>解決策略</span><span>9 / 10</span></div>
+    </section>
+    <section class="slide">
+      <div class="label">結論</div>
+      <h2>快樂要怎樣才會行？</h2>
+      <p>知道自己在哪裡，要往哪裡走，並用適合自己的速度前進。</p>
+      <p><strong>不是落後，而是找到自己的節奏。</strong></p>
+      <div class="footer"><span>結論</span><span>10 / 10</span></div>
+    </section>
+  </main>
+  <div class="controls">
+    <button aria-label="上一頁" onclick="move(-1)">‹</button>
+    <button aria-label="下一頁" onclick="move(1)">›</button>
+  </div>
+  <script>
+    const slides = [...document.querySelectorAll(".slide")];
+    let index = 0;
+    function show(next) {
+      index = Math.max(0, Math.min(slides.length - 1, next));
+      slides.forEach((slide, i) => slide.classList.toggle("active", i === index));
+    }
+    function move(step) { show(index + step); }
+    window.addEventListener("keydown", (event) => {
+      if (["ArrowRight", "PageDown", " "].includes(event.key)) move(1);
+      if (["ArrowLeft", "PageUp"].includes(event.key)) move(-1);
+      if (event.key === "Home") show(0);
+      if (event.key === "End") show(slides.length - 1);
+    });
+  </script>
+</body>
+</html>
